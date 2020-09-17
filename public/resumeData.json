@@ -1,15 +1,15 @@
 {
   "main": {
     "name": "Sonu Kumar",
-    "occupation": "Co-Founder and CTO at Dukandar & MERN Stack Freelancer",
+    "occupation": "Co-Founder & CTO at Dukandar | Full Stack (MERN) Engineer",
     "description": "Turning Dreams into Reality",
     "image": "sonu_ig.jpg",
-    "bio": "My name is Sonu, I'm a Full Stack (MERN) Developer. Currently I'm working at Dukandar as Co-Founder & CTO. I also do freelancing work and teach part-time.",
+    "bio": "I'm a Full Stack (MERN) engineer and Co-Founder & CTO at Dukandar, where I lead a team of 4 and build products that help local shopkeepers sell online. Before that I spent three years at Tredence Analytics building web apps and data pipelines for a telecom client. I also take on freelance projects and teach part-time.",
     "contactmessage": "Get in touch with me to receive further details, get together and do freelancing or anything else.",
     "email": "sonu077@gmail.com",
     "phone": "+91 72 0468 7621",
     "address": {
-      "street": "180 NL HOMES ASHRAYA LAYOUT",
+      "street": "",
       "city": "Bengaluru",
       "state": "Karnataka",
       "zip": "560048"
@@ -40,7 +40,7 @@
     ]
   },
   "resume": {
-    "skillmessage": "Here you can create a short write-up of your skills to show off to employers",
+    "skillmessage": "Full Stack (MERN) engineer with 8+ years of experience building web apps and APIs, designing databases, and leading engineering teams.",
     "education": [
       {
         "school": "National Institute of Technology Karnataka",
@@ -52,9 +52,9 @@
     "work": [
       {
         "company": "Dukandar",
-        "title": "Co-Founder & CTO ",
+        "title": "Co-Founder & CTO",
         "years": "July 2020 - Present",
-        "description": "Working on MERN Stack for Website and Api Design in Nodejs. Leading a team of 4 members."
+        "description": "Co-founded Dukandar and own its technology: MERN web apps and Node.js APIs that let shopkeepers sell online. Lead a team of 4 engineers."
       },
       {
         "company": "Tredence Analytics",
